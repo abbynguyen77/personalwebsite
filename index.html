@@ -17,11 +17,36 @@
       margin: clamp(3.5rem, 11vw, 8rem) auto 4rem;
     }
 
+    .heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem clamp(0.75rem, 3vw, 1.5rem);
+    }
+
     h1 {
       margin: 0;
       font-size: clamp(2.5rem, 8vw, 4rem);
       line-height: 1.04;
       letter-spacing: -0.055em;
+    }
+
+    .resume-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      padding: 0 0.9rem;
+      border-radius: 0.375rem;
+      background: #eeebe5;
+      color: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .resume-link:hover,
+    .resume-link:focus-visible {
+      background: #e3ded5;
     }
 
     nav {
@@ -99,7 +124,10 @@
 <body>
   <main>
     <header>
-      <h1>Abby Nguyen</h1>
+      <div class="heading">
+        <h1>Abby Nguyen</h1>
+        <a class="resume-link" href="./resume.pdf" type="application/pdf">Résumé</a>
+      </div>
       <nav aria-label="Social and contact links">
         <button type="button" aria-label="Instagram" title="Instagram" disabled>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
